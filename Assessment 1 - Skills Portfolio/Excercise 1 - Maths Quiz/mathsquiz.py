@@ -28,7 +28,7 @@ def rng(difficulty):    # Rng stands for random number generator
     else:     # Else works as well because only other option provided is hard
         return random.randint(1000, 9999), random.randint(1000, 9999)     # Hard returns triple digits
 
-def operation():     # Returns random operation for each question
+def operator():     # Returns random operator for each question
     return random.choice(["+", "-"])
 
 def check_guess(guess, answer):
@@ -50,7 +50,7 @@ def next_question():
     attempts = 0     # Resets attempts every question
     question_number += 1     # Increases question number every time it is called
     num1, num2 = rng(difficulty)
-    op = operation()
+    op = operator()
     if op == "+":
         answer = num1 + num2
     else:
