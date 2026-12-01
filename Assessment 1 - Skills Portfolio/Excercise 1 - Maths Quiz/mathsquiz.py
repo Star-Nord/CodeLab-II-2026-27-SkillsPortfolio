@@ -9,9 +9,9 @@ attempts = 0     # Attempts per question
 question_number = 0     # Tracks question user is on
 total_questions = 10    # Amount of questions per quiz
 difficulty = "easy"
-num1 = 0     # Operator
-num2 = 0     # Operand
-op = "+"     # Operation
+num1 = 0     # Operand 1
+num2 = 0     # Operand 2
+op = "+"     # Operator
 answer = 0     # Correct answer to question
 quiz_over = False
 
